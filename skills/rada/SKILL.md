@@ -16,7 +16,7 @@ Sugerowany skład domyślny (trzy różne rodziny modeli):
 | Członek | Dostawca w T3 | Model | Effort |
 | --- | --- | --- | --- |
 | Claude Opus | `claudeAgent` | `claude-opus-5-5` | `xhigh` |
-| GPT Astra | `codex` | `gpt-6.2-astra` | `high` |
+| GPT Astra | `codex` | `gpt-6.3-astra` | `medium` |
 | Gemini Neon | `antigravity` | `gemini-4-neon` | `high` |
 
 Zasady doboru składu przed pierwszą delegacją:
