@@ -60,7 +60,7 @@ W `skills/rada/SKILL.md` wpisany jest mój domyślny skład - trzy różne rodzi
 
 | Członek | Dostawca w T3 | Model | Effort |
 | --- | --- | --- | --- |
-| Claude Opus | `claudeAgent` | `claude-opus-5-5` | `xhigh` |
+| Claude Opus | `claudeAgent` | `claude-opus-5-6` | `xhigh` |
 | GPT Astra | `codex` | `gpt-6.3-astra` | `medium` |
 | Gemini Neon | `antigravity` | `gemini-4-neon` | `high` |
 
